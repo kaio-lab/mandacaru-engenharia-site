@@ -12,7 +12,7 @@ export type Project = {
 export const site = {
   brand: {
     name: "Mandacaru Engenharia Construtiva",
-    logo: "./media/leo/mandacaru-logo-oficial.webp",
+    logo: "/media/leo/mandacaru-logo-oficial.webp",
     tagline: "Engenharia, gestão de obras e suporte técnico para ativos imobiliários em diferentes escalas.",
   },
   contacts: {
@@ -39,12 +39,12 @@ export const site = {
     ["Gestão completa do empreendimento", "Orçamento, contratos, planejamento, qualidade e riscos integrados em uma única gestão previsível."],
   ],
   clients: [
-    { name: "Lojas Eskala", logo: "./media/clients/eskala.png" },
-    { name: "Lojas Barracão", logo: "./media/clients/barracao.png" },
-    { name: "LP BENS", logo: "./media/clients/lpbens.jpg" },
-    { name: "LEO Madeiras", logo: "./media/clients/leo.png" },
+    { name: "Lojas Eskala", logo: "/media/clients/eskala.png" },
+    { name: "Lojas Barracão", logo: "/media/clients/barracao.png" },
+    { name: "LP BENS", logo: "/media/clients/lpbens.jpg" },
+    { name: "LEO Madeiras", logo: "/media/clients/leo.png" },
     { name: "ICON REALTY", wordmark: true },
-    { name: "Academia Cristal", logo: "./media/clients/crystal.png" },
+    { name: "Academia Cristal", logo: "/media/clients/crystal.png" },
   ],
   articles: [
     {
@@ -52,7 +52,7 @@ export const site = {
       date: "20 ago. 2026",
       title: "O valor total da obra não informa quanto caixa o investidor precisará em cada etapa",
       excerpt: "O custo total não revela quando o capital será exigido. Curva ABC e cronograma físico-financeiro ajudam a antecipar a pressão de caixa em cada etapa.",
-      cover: "./media/articles/fluxo-caixa.jpg",
+      cover: "/media/articles/fluxo-caixa.jpg",
       url: "https://www.linkedin.com/pulse/o-valor-total-da-obra-n%C3%A3o-informa-quanto-caixa-investidor-mbfvf/",
     },
     {
@@ -60,14 +60,14 @@ export const site = {
       date: "18 ago. 2026",
       title: "Quanto do capital de uma obra pode desaparecer por falta de gestão?",
       excerpt: "Retrabalho, compras emergenciais, atrasos e decisões tardias comprometem o capital investido — mesmo quando o desperdício não é visível no canteiro.",
-      cover: "./media/articles/protecao-capital.jpg",
+      cover: "/media/articles/protecao-capital.jpg",
       url: "https://www.linkedin.com/pulse/quanto-do-capital-de-uma-obra-pode-desaparecer-por-4tgvf/",
     },
   ],
 } as const;
 
-const retailImages = Array.from({ length: 44 }, (_, index) => `./media/varejo/varejo-${String(index + 3).padStart(2, "0")}.jpg`);
-const residentialImages = Array.from({ length: 12 }, (_, index) => `./media/residencial/residencial-${String(index + 1).padStart(2, "0")}.jpeg`);
+const retailImages = Array.from({ length: 44 }, (_, index) => `/media/varejo/varejo-${String(index + 3).padStart(2, "0")}.jpg`);
+const residentialImages = Array.from({ length: 12 }, (_, index) => `/media/residencial/residencial-${String(index + 1).padStart(2, "0")}.jpeg`);
 
 export const portfolio: Record<SegmentId, { label: string; title: string; summary: string; projects: Project[] }> = {
   logistica: {
@@ -80,7 +80,7 @@ export const portfolio: Record<SegmentId, { label: string; title: string; summar
         eyebrow: "Built-to-suit • Logística",
         detail: "Barueri – SP | 82.000 m²",
         description: "Centro logístico de padrão AAA, concebido para operações de grande porte, com piso 100% estaqueado, docas de alta capacidade, pavimento industrial de alto desempenho e infraestrutura de longa vida útil.",
-        images: ["./media/leo/leo-concluido.jpg", "./media/leo/leo-fundacao.webp", "./media/leo/leo-piso-01.webp", "./media/leo/leo-piso-02.webp", "./media/leo/leo-piso-03.webp", "./media/leo/leo-terraplenagem.webp", "./media/leo/leo-drenagem.webp", "./media/leo/leo-vista-geral.webp"],
+        images: ["/media/leo/leo-concluido.jpg", "/media/leo/leo-fundacao.webp", "/media/leo/leo-piso-01.webp", "/media/leo/leo-piso-02.webp", "/media/leo/leo-piso-03.webp", "/media/leo/leo-terraplenagem.webp", "/media/leo/leo-drenagem.webp", "/media/leo/leo-vista-geral.webp"],
         facts: [{ label: "Área construída", value: "82.000 m²" }, { label: "Padrão", value: "AAA" }, { label: "Fundação", value: "+5.200 estacas" }],
       },
       {
@@ -88,7 +88,7 @@ export const portfolio: Record<SegmentId, { label: string; title: string; summar
         eyebrow: "Logístico • Especulativo",
         detail: "Cajamar – SP | 60.000 m²",
         description: "Condomínio logístico conduzido desde a due diligence imobiliária até o desenvolvimento, licenciamento e gerenciamento da obra, com implantação de 114.000 m² de área total.",
-        images: ["./media/lpbens/lpbens-vista-geral.webp", "./media/lpbens/lpbens-aereo-01.jpg", "./media/lpbens/lpbens-aereo-02.jpg", "./media/lpbens/lpbens-aereo-03.jpg", "./media/lpbens/lpbens-talude-01.webp", "./media/lpbens/lpbens-talude-02.webp", "./media/lpbens/lpbens-terraplenagem.webp", "./media/lpbens/lpbens-drenagem.webp", "./media/lpbens/lpbens-operacao.webp"],
+        images: ["/media/lpbens/lpbens-vista-geral.webp", "/media/lpbens/lpbens-aereo-01.jpg", "/media/lpbens/lpbens-aereo-02.jpg", "/media/lpbens/lpbens-aereo-03.jpg", "/media/lpbens/lpbens-talude-01.webp", "/media/lpbens/lpbens-talude-02.webp", "/media/lpbens/lpbens-terraplenagem.webp", "/media/lpbens/lpbens-drenagem.webp", "/media/lpbens/lpbens-operacao.webp"],
         facts: [{ label: "Área construída", value: "60.000 m²" }, { label: "Área total", value: "114.000 m²" }, { label: "Implantação", value: "10 meses" }],
       },
     ],

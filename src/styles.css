@@ -23,3 +23,51 @@ footer { display:grid; grid-template-columns:1.2fr .7fr .7fr; gap:60px; padding:
 .footer-access { color:#ffffff99; font-size:11px; font-weight:800; }
 .footer-access:hover { color:var(--lime); }
 @media (max-width:900px) { .header-access { display:none; } }
+
+/* Navegação por links (páginas internas e home) */
+.desktop-nav a { color:#36424b; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.16em; }
+.desktop-nav a:hover { color:var(--lime-deep); }
+.mobile-nav a.mobile-link { display:flex; justify-content:space-between; margin:0; padding:15px 0; border-bottom:1px solid var(--line); background:none; color:inherit; font-size:12px; font-weight:400; letter-spacing:0; text-align:left; text-transform:none; }
+footer { grid-template-columns:1.2fr .8fr .7fr .5fr; }
+footer>div:not(:first-child)>a:not(.footer-access) { color:#ffffff99; font-size:14px; }
+footer>div:not(:first-child)>a:hover { color:var(--lime); }
+.service-card { display:block; color:inherit; }
+.more-link { display:inline-block; margin-top:18px; color:var(--lime-deep); font-size:11px; font-style:normal; font-weight:900; letter-spacing:.12em; text-transform:uppercase; }
+.case-link { margin-top:22px; }
+
+/* Páginas internas: serviços, obras e regiões */
+.inner-page { padding-top:78px; }
+.page-hero { display:grid; grid-template-columns:1fr 1fr; max-width:1480px; margin:auto; background:var(--canvas); }
+.page-hero-copy { padding:70px 56px 80px; }
+.page-hero h1 { font-size:clamp(38px,4.2vw,64px); line-height:.98; }
+.page-hero-image { min-height:460px; }
+.page-hero-image img { width:100%; height:100%; object-fit:cover; }
+.breadcrumbs { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:26px; color:#849098; font-size:12px; }
+.breadcrumbs i { margin-right:6px; font-style:normal; }
+.breadcrumbs a:hover { color:var(--lime-deep); }
+.breadcrumbs b { color:#36424b; font-weight:700; }
+.detail-section { display:grid; grid-template-columns:1.4fr .6fr; gap:50px; background:#fff; max-width:none; }
+.detail-section>* { max-width:none; }
+.detail-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.detail-grid article { padding:28px; border:1px solid var(--line); border-radius:18px; background:#fff; box-shadow:var(--shadow); }
+.detail-grid h2 { margin:0 0 12px; font-size:22px; line-height:1.2; letter-spacing:-.01em; }
+.detail-grid p,.body-text,.faq-section p { color:var(--body); font-size:16px; line-height:1.8; }
+.body-text a { color:var(--lime-deep); font-weight:700; }
+.detail-section aside { padding:28px; border-left:2px solid var(--lime); background:var(--mist); align-self:start; }
+.detail-section aside ul { margin:16px 0 0; padding-left:18px; color:#36424b; line-height:2; }
+.cases-section { background:var(--canvas); }
+.case-grid,.link-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; margin-top:28px; }
+.case-card,.link-grid a { display:block; overflow:hidden; border:1px solid var(--line); border-radius:18px; background:#fff; box-shadow:var(--shadow); transition:transform .2s ease; }
+.case-card:hover,.link-grid a:hover { transform:translateY(-4px); }
+.case-card img { width:100%; height:210px; object-fit:cover; }
+.case-card>div,.link-grid a { padding:24px; }
+.case-card span { color:var(--lime-deep); font-size:10px; font-weight:900; letter-spacing:.12em; text-transform:uppercase; }
+.case-card h3,.link-grid h3 { margin:10px 0 6px; font-size:20px; }
+.case-card p,.link-grid p { margin:0; color:var(--body); font-size:14px; line-height:1.7; }
+.gallery-section { background:#fff; max-width:none; }
+.photo-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:12px; max-width:1380px; margin:auto; }
+.photo-grid img { width:100%; height:220px; object-fit:cover; border-radius:12px; }
+.faq-section { background:#fff; }
+.faq-section details { padding:20px 0; border-bottom:1px solid var(--line); }
+.faq-section summary { cursor:pointer; font-size:18px; font-weight:700; }
+@media (max-width:900px) { .page-hero,.detail-section,.detail-grid { grid-template-columns:1fr; } .page-hero-copy { padding:48px 24px; } .page-hero-image { min-height:300px; } footer { grid-template-columns:1fr 1fr; } }
